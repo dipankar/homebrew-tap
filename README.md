@@ -1,5 +1,7 @@
 # homebrew-tap
 
+[![License](https://img.shields.io/github/license/dipankar/homebrew-tap)](LICENSE)
+
 Homebrew tap for command-line tools by Dipankar Sarkar.
 
 ## Formulae
